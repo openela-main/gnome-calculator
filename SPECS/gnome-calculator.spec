@@ -4,7 +4,7 @@
 %global tarball_version %%(echo %{version} | tr '~' '.')
 
 Name:           gnome-calculator
-Version:        46.1
+Version:        46.3
 Release:        1%{?dist}
 Summary:        A desktop calculator
 
@@ -105,6 +105,10 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/org.gnome.Calculator
 
 
 %changelog
+* Thu May 15 2025 Lukas Tyrychtr <ltyrycht@redhat.com>
+- Update to 46.3.
+  Resolves: RHEL-89562
+
 * Thu Nov 21 2024 Tomas Popela <tpopela@redhat.com> - 46.1-1
 - Update to 46.1
 
